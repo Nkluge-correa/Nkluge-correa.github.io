@@ -23,7 +23,7 @@ repository               : "https://nkluge-correa.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "me.png"
+  avatar           : "profile.jpeg"
   name             : "Nicholas Kluge Corrêa"
   pronouns         : "He/Him"  
   bio              : "I am a postdoctoral researcher at the University of Bonn working with AI and other cool things."
