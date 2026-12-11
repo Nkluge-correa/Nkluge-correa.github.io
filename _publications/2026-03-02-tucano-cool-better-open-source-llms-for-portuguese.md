@@ -3,11 +3,13 @@ title: "Tucano 2 Cool: Better Open Source LLMs for Portuguese"
 collection: publications
 category: manuscripts
 permalink: /publication/2026-03-03-tucano-cool-better-open-source-llms-for-portuguese
-excerpt: 'This study introduces Tucano 2, a suite of open-source large language models (LLMs) with 0.5-3.7 billion parameters, designed to fill gaps in Portuguese LLM development. We extend our dataset, GigaVerbo-v2, and introduce new synthetic and post-training datasets to enhance training across various domains. Through extensive ablation studies, we develop pretraining and continual pretraining recipes that achieve state-of-the-art performance on Portuguese-language benchmarks.'
+excerpt: 'Accepted as a long paper to Findings of EACL 2027. This study introduces Tucano 2, a suite of open-source large language models (LLMs) with 0.5-3.7 billion parameters, designed to fill gaps in Portuguese LLM development. We extend our dataset, GigaVerbo-v2, and introduce new synthetic and post-training datasets to enhance training across various domains. Through extensive ablation studies, we develop pretraining and continual pretraining recipes that achieve state-of-the-art performance on Portuguese-language benchmarks.'
 date: 2026-03-03
 venue: 'ArXiV'
 paperurl: "https://arxiv.org/abs/2603.03543"
 ---
+
+**Conference acceptance:** Accepted as a long paper to Findings of EACL 2027 under the title [Compute-Efficient Specialization of Multilingual LLMs: A Portuguese Case Study](https://openreview.net/forum?id=7w4OnQnP1j).
 
 **Abstract** 
 
