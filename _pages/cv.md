@@ -40,7 +40,7 @@ My open-source work follows the same arc as my research: building open language 
 
 * **[LLM Foundry (Polygl0t)](https://github.com/Polygl0t/llm-foundry)** — Cluster-ready codebase for training and evaluating LLMs, covering data processing, tokenization, pretraining, alignment (SFT/DPO/GRPO), synthetic-data generation and evaluation.
 * **[Language Model Evaluation Harness (Polygl0t fork)](https://github.com/Polygl0t/lm-evaluation-harness)** — Evaluation backbone for our models, synced with EleutherAI's harness, along with all the evaluations we have implemented over the years (see branches).
-* **[Tucano](https://github.com/Nkluge-correa/Tucano)** and **[TeenyTinyLlama](https://github.com/Nkluge-correa/TeenyTinyLlama)** — Natively pre-trained open Portuguese language models, from tiny to larger scale.
+* **[Tucano 3 (Tucano Trem3ndous)](https://huggingface.co/blog/Polygl0t/tucano3)** — Third generation of our open-source Portuguese LLMs: twelve models from 0.5B to 35B-A3B (Base, Instruct, and Think), with context windows up to 131K tokens, native reasoning in Portuguese, and the full pipeline (datasets, code, logs, and evaluations) openly released.
 
 **AI ethics, safety and alignment**
 
