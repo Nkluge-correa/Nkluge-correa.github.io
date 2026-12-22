@@ -38,8 +38,8 @@ My open-source work follows the same arc as my research: building open language 
 
 **Open models and training infrastructure**
 
-* **[LLM Foundry (Polygl0t)](https://github.com/Polygl0t/llm-foundry)** — Cluster-ready codebase for training and evaluating LLMs, covering data processing, tokenization, pretraining, alignment (SFT/DPO/GRPO), synthetic-data generation and evaluation.
-* **[Language Model Evaluation Harness (Polygl0t fork)](https://github.com/Polygl0t/lm-evaluation-harness)** — Evaluation backbone for our models, synced with EleutherAI's harness, along with all the evaluations we have implemented over the years (see branches).
+* **[LLM Foundry](https://github.com/Polygl0t/llm-foundry)** — Cluster-ready codebase for training and evaluating LLMs, covering data processing, tokenization, pretraining, alignment (SFT/DPO/GRPO), synthetic-data generation and evaluation. Our codebase shows strong scaling performance on large HPC systems up to hundreds of GPU nodes. All models and datasets built under the Polyglot project used the LLM Foundry for development.
+* **[Language Model Evaluation Harness (Polygl0t fork)](https://github.com/Polygl0t/lm-evaluation-harness)** — Evaluation backbone for our models, synced with EleutherAI's harness, along with all the evaluations we have implemented over the years (see branches). All models built under the Polyglot project used the evals in this fork for evaluation.
 * **[Tucano 3 (Tucano Trem3ndous)](https://huggingface.co/blog/Polygl0t/tucano3)** — Third generation of our open-source Portuguese LLMs: twelve models from 0.5B to 35B-A3B (Base, Instruct, and Think), with context windows up to 131K tokens, native reasoning in Portuguese, and the full pipeline (datasets, code, logs, and evaluations) openly released.
 
 **AI ethics, safety and alignment**
